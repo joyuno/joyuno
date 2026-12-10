@@ -22,7 +22,7 @@
 **플랫폼 개발·자동화 시스템**을 빠르게 프로토타이핑합니다. 그 외에도 Frontier 모델 조합 Workflow, Context 엔지니어링을 활용한 subagent 기반 Workflow, 매일 돌아가는 작은 자동화들이 모여 의미있는 가치가 될때 재미를 느낍니다!
 
 🎯 **관심 분야** — AI Agents · LLM Workflows · Quantitative Trading · Dev Tooling
-🌱 **요즘은** — Oyeon(사주 소개팅 어플), Omnitrace(Observability Platform (RUM & APM)), riff(비개발자를 위한 개발 자동화 플러그인)
+🌱 **요즘은** — Lepons(여러 PC의 AI 코딩 에이전트를 한 화면에서), 오연(사주 궁합 매칭), riff(비개발자를 위한 개발 자동화 플러그인)
 
 ---
 
@@ -30,18 +30,22 @@
 
 | Project | Status | Progress |
 |---|---|---:|
+| 🧭 [Lepons](https://lepons.app) — 여러 PC의 AI 코딩 에이전트를 한 화면에서 · Desktop + Mobile ([repo](https://github.com/joyuno/lepons)) | 🟢 Live · v1.14.1 | ![90%](https://geps.dev/progress/90) |
+| 🔒 saju-oyeon — 사주 궁합 매칭 「오연(五缘)」 · 웹 결제 운영 중 · FastAPI + Flutter | 🟢 Live | ![85%](https://geps.dev/progress/85) |
 | 📰 [ai-tech-digest](https://github.com/joyuno/ai-tech-digest) — daily AI 트렌드 자동 수집·요약·발행 | 🟢 Live | ![100%](https://geps.dev/progress/100) |
-| 📝 [Dev Blog](https://joyuno.github.io) — 매일 자동 발행되는 회고 일지와 개발 블로그 | 🟢 Live | ![90%](https://geps.dev/progress/90) |
-| 🔒 hermes_with_claude_code — Hermes Agent sidecar + MCP peer architecture (Fable 5) | 🟡 Active | ![50%](https://geps.dev/progress/50) |
-| 🔒 home_assistant — Voice PE → Home Assistant → Claude Code 음성 명령 파이프라인 | 🟡 Active | ![50%](https://geps.dev/progress/50) |
-| 🎮 [studyandgame-godot](https://github.com/joyuno/studyandgame-godot) — 나만의 문제집으로 공부하며 게임하자 | 🟡 Active | ![60%](https://geps.dev/progress/60) |
-| 📚 [workbook](https://github.com/joyuno/workbook) — Claude Code Plugin · 학습자료 → YAML 나만의 문제집 | 🟡 Active | ![60%](https://geps.dev/progress/60) |
-| 🌊 [riff](https://github.com/joyuno/riff) — AI-Native Project Loop · Claude Code Plugin | 🟡 Beta | ![60%](https://geps.dev/progress/60) |
-| 🔒 tr-box — 로그프레소 연동 소명처리시스템 | 🟡 Active | ![80%](https://geps.dev/progress/80) |
+| 📝 [Dev Blog](https://joyuno.github.io) — 매일 자동 발행되는 개발 일지 | 🟢 Live | ![100%](https://geps.dev/progress/100) |
+| 🌊 [riff](https://github.com/joyuno/riff) — AI-Native Project Loop · Claude Code Plugin | 🟢 v1.0 | ![90%](https://geps.dev/progress/90) |
 | 🔒 omnitrace — Observability Platform (RUM & APM) | 🟡 Active | ![70%](https://geps.dev/progress/70) |
-| 🔒 saju-oyeon — 사주 소개팅 앱 「오연(五缘)」 · FastAPI + Flutter | 🟡 Active | ![80%](https://geps.dev/progress/80) |
-| 🔒 bit-scalp — 알트코인 퀀트 스캘핑 봇 · regime별 백테스트 전략 | 🟡 Active | ![80%](https://geps.dev/progress/80) |
-| 🔒 ficeptterminal — Fincept Terminal 개조 · DCA·콜백 종목 스크리너 | 🟡 Active | ![60%](https://geps.dev/progress/60) |
+
+### ⏸️ 잠시 멈춤
+| Project | Progress |
+|---|---:|
+| 🎮 [studyandgame-godot](https://github.com/joyuno/studyandgame-godot) — 나만의 문제집으로 공부하며 게임하자 | ![60%](https://geps.dev/progress/60) |
+| 📚 [workbook](https://github.com/joyuno/workbook) — Claude Code Plugin · 학습자료 → YAML 나만의 문제집 | ![50%](https://geps.dev/progress/50) |
+| 🔒 bit-scalp — 알트코인 퀀트 봇 · 스캘핑 → 스윙 전략 전환 | ![60%](https://geps.dev/progress/60) |
+| 🔒 ficeptterminal — Fincept Terminal 개조 · DCA·콜백 종목 스크리너 | ![40%](https://geps.dev/progress/40) |
+| 🔒 home_assistant — Voice PE → Home Assistant → Claude Code 음성 명령 파이프라인 | ![30%](https://geps.dev/progress/30) |
+| 🔒 hermes_with_claude_code — Hermes Agent sidecar + MCP peer architecture | ![20%](https://geps.dev/progress/20) |
 
 ### 🏁 완료
 | Project | |
@@ -82,7 +86,7 @@
 
 </div>
 
-**🛠️ Stacks** — `Python` · `TypeScript` · `FastAPI` · `Next.js` · `React` · `Electron` · `Godot` · `PostgreSQL`
+**🛠️ Stacks** — `Python` · `TypeScript` · `FastAPI` · `Next.js` · `React` · `Electron` · `Flutter` · `Godot` · `PostgreSQL`
 **🤖 AI/LLM** — `Claude` · `OpenRouter` · `DeepSeek` · `LangChain` · `Langfuse` · `uv`
 **🔧 Tools** — `GitHub Actions` · `Docker` · `rclone`
 
@@ -96,6 +100,6 @@
 - 📰 **AI Tech Digest** — https://joyuno.github.io/ai-tech-digest/
 - ✏️ **Dev Blog** — https://joyuno.github.io/
 
-<sub>🐱 매일 23:55 KST · AI 회고 일지 자동 발행 · 일요일 23:00 KST · weekly AI/ML 논문 다이제스트</sub>
+<sub>🐱 매일 23:55 KST · 개발 일지 자동 발행 · 일요일 23:00 KST · weekly AI/ML 논문 다이제스트</sub>
 
-<!-- last refresh: 2026-06-15T06:03:10Z -->
+<!-- last refresh: 2026-12-10 -->
