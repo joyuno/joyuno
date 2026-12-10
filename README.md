@@ -45,7 +45,6 @@
 | 🔒 bit-scalp — 알트코인 퀀트 봇 · 스캘핑 → 스윙 전략 전환 | ![60%](https://geps.dev/progress/60) |
 | 🔒 ficeptterminal — Fincept Terminal 개조 · DCA·콜백 종목 스크리너 | ![40%](https://geps.dev/progress/40) |
 | 🔒 home_assistant — Voice PE → Home Assistant → Claude Code 음성 명령 파이프라인 | ![30%](https://geps.dev/progress/30) |
-| 🔒 hermes_with_claude_code — Hermes Agent sidecar + MCP peer architecture | ![20%](https://geps.dev/progress/20) |
 
 ### 🏁 완료
 | Project | |
