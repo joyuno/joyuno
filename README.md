@@ -30,7 +30,7 @@
 
 | Project | Status | Progress |
 |---|---|---:|
-| 🧭 [Lepons](https://lepons.app) — 여러 PC의 AI 코딩 에이전트를 한 화면에서 · Desktop + Mobile ([repo](https://github.com/joyuno/lepons)) | 🟢 Live · v1.14.1 | ![90%](https://geps.dev/progress/90) |
+| 🧭 [Lepons](https://lepons.app) — 여러 PC의 AI 코딩 에이전트를 한 화면에서 · Desktop + Mobile ([repo](https://github.com/joyuno/lepons)) | 🟢 Live · v1.14.1 | ![100%](https://geps.dev/progress/100) |
 | 🔒 saju-oyeon — 사주 궁합 매칭 「오연(五缘)」 · 웹 결제 운영 중 · FastAPI + Flutter | 🟢 Live | ![85%](https://geps.dev/progress/85) |
 | 📰 [ai-tech-digest](https://github.com/joyuno/ai-tech-digest) — daily AI 트렌드 자동 수집·요약·발행 | 🟢 Live | ![100%](https://geps.dev/progress/100) |
 | 📝 [Dev Blog](https://joyuno.github.io) — 매일 자동 발행되는 개발 일지 | 🟢 Live | ![100%](https://geps.dev/progress/100) |
