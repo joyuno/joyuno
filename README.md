@@ -6,7 +6,7 @@
 
 <p>
   <b>Software Engineer · AI Engineer </b><br/>
-  <sub>LLM 워크플로 자동화 · 매일 발행되는 dev-blog · weekly AI/ML 논문 다이제스트</sub>
+  <sub>LLM 워크플로 자동화 · 매일 발행되는 dev-blog · AI 테크 다이제스트</sub>
 </p>
 
 <a href="https://joyuno.github.io"><img src="https://img.shields.io/badge/Dev_Blog-181717?style=for-the-badge&logo=jekyll&logoColor=white"/></a>
@@ -30,7 +30,7 @@
 
 | Project | Status | Progress |
 |---|---|---:|
-| 🧭 [Lepons](https://lepons.app) — 여러 PC의 AI 코딩 에이전트를 한 화면에서 · Desktop + Mobile ([repo](https://github.com/joyuno/lepons)) | 🟢 Live · v1.14.1 | ![100%](https://geps.dev/progress/100) |
+| 🧭 [Lepons](https://lepons.app) — 여러 PC의 AI 코딩 에이전트를 한 화면에서 · Desktop + Mobile ([repo](https://github.com/joyuno/lepons)) | 🟢 Live · v1.14.2 | ![100%](https://geps.dev/progress/100) |
 | 🔒 saju-oyeon — 사주 궁합 매칭 「오연(五缘)」 · 웹 결제 운영 중 · FastAPI + Flutter | 🟢 Live | ![85%](https://geps.dev/progress/85) |
 | 📰 [ai-tech-digest](https://github.com/joyuno/ai-tech-digest) — daily AI 트렌드 자동 수집·요약·발행 | 🟢 Live | ![100%](https://geps.dev/progress/100) |
 | 📝 [Dev Blog](https://joyuno.github.io) — 매일 자동 발행되는 개발 일지 | 🟢 Live | ![100%](https://geps.dev/progress/100) |
@@ -99,6 +99,6 @@
 - 📰 **AI Tech Digest** — https://joyuno.github.io/ai-tech-digest/
 - ✏️ **Dev Blog** — https://joyuno.github.io/
 
-<sub>🐱 매일 23:55 KST · 개발 일지 자동 발행 · 일요일 23:00 KST · weekly AI/ML 논문 다이제스트</sub>
+<sub>🐱 매일 23:55 KST · 개발 일지 자동 발행 · 매일 08:00 KST · AI 테크 다이제스트 자동 발행</sub>
 
-<!-- last refresh: 2026-12-10 -->
+<!-- last refresh: 2026-12-13 -->
